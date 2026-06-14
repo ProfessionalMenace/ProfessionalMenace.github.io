@@ -1,0 +1,9 @@
+title: Menacing Blog
+description: If you are reading this you are a big smelly nerd 
+url: "ProfessionalMenace.github.io" 
+github_username: ProfessionalMenace
+
+theme: minima
+plugins:
+  - jekyll-feed
+
